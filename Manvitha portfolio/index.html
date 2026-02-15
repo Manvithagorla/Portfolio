@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manvitha Gorla Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(135deg,#f5f7fa,#e4e9f0);
+    color:#333;
+    display: flex; /* sidebar + content */
+}
+
+/* Left sidebar for navigation */
+.nav-buttons{
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px; /* slightly wider for bigger buttons */
+    height: 100vh;
+    padding: 25px;
+    gap: 15px;
+    background: #f5f7fa;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.nav-buttons button{
+    width: 100%;
+    padding:16px 12px; /* increased padding */
+    border:none;
+    border-radius:12px; /* bigger border-radius for bigger buttons */
+    background:#1c7ed6;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    text-align: left;
+    font-size:18px; /* increased font size */
+}
+
+.nav-buttons button:hover{
+    opacity:0.85;
+}
+
+/* Main content */
+.main-content{
+    margin-left: 240px; /* adjusted for wider sidebar */
+    padding: 40px;
+    width: calc(100% - 240px);
+}
+
+.hero{
+    text-align:center;
+    padding:40px 20px 20px; /* medium spacing */
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:5px; /* gap between name and tagline */
+    color:#1c7ed6;
+}
+
+.hero p{
+    font-size:20px;
+    opacity:0.8;
+    margin-bottom:15px; /* space before profile picture */
+}
+
+/* Profile image style */
+.hero img{
+    width: 270px;
+    height: 270px;
+    border-radius: 0;
+    margin: 15px 0; /* medium spacing around the image */
+    object-fit: cover;
+    border:3px solid #1c7ed6;
+}
+
+/* Sections */
+.section{
+    display:none;
+    max-width:1000px;
+    margin:30px auto;
+    padding:40px;
+    background:rgba(255,255,255,1);
+    color:#333;
+    border-radius:25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-size:22px; /* increased font size for section content */
+    line-height:1.8; /* better readability */
+}
+
+/* Smaller border for About section */
+#about.section {
+    border-radius:12px;
+}
+
+.section.active{
+    display:block;
+}
+
+/* Cards inside sections */
+.card{
+    background: #ffffff;
+    color: #333;
+    padding:25px;
+    border-radius:18px;
+    margin:20px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-size:20px; /* larger font size inside cards */
+    line-height:1.6;
+}
+
+h2{
+    color:#1c7ed6;
+    font-size:29px; /* heading slightly bigger */
+    margin-bottom:15px;
+}
+
+.card p{
+    margin:6px 0; /* spacing for readability */
+}
+
+.section a {
+    color: #1c7ed6;
+    text-decoration: none;
+    font-weight: 600;
+    font-size:18px; /* link font size matches card */
+}
+
+.section a:hover {
+    text-decoration: underline;
+    opacity: 0.85;
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav-buttons">
+<button type="button" onclick="showSection('about')">👩‍💻 About</button>
+<button type="button" onclick="showSection('education')">🎓 Education</button>
+<button type="button" onclick="showSection('internship')">🏢 Internship Experience</button>
+<button type="button" onclick="showSection('projects')">🚀 Projects</button>
+<button type="button" onclick="showSection('skills')">🧠 Skills</button>
+<button type="button" onclick="showSection('certifications')">📜 Certifications</button>
+<button type="button" onclick="showSection('contact')">📞 Contact</button>
+</div>
+
+<div class="main-content">
+
+<!-- About Section including Hero -->
+<div id="about" class="section active">
+<div class="hero">
+<h1>Gorla Manvitha</h1>
+<p>🚀 AI & Machine Learning Enthusiast | B.Tech Student</p>
+<img src="profile.jpg" alt="Profile Picture">
+</div>
+
+<h2>👩‍💻 About Me</h2>
+<div class="card">
+Aspiring software engineer and final-year B.Tech student in Artificial Intelligence & Machine Learning, seeking an entry-level opportunity to contribute to software design, development, and maintenance across applications. Eager to work in collaborative environments, follow development best practices and deliver reliable, scalable solutions aligned with business needs while continuously improving technical expertise.
+</div>
+</div>
+
+<div id="education" class="section">
+<h2>🎓 Education</h2>
+<div class="card">
+<b>Malla Reddy Engineering College for Women</b><br>
+Maisammaguda, Secunderabad, Telangana<br>
+B.Tech Computer Science Engineering – AIML<br>
+GPA: 9.03
+</div>
+<div class="card">
+<b>Krishnaveni Junior College</b><br>
+Bhadradri Kothagudem, Telangana<br>
+Intermediate – MPC<br>
+Percentage: 96.9
+</div>
+<div class="card">
+<b>Sri Chaitanya School</b><br>
+Bhadradri Kothagudem, Telangana<br>
+High School<br>
+GPA: 10
+</div>
+</div>
+
+<div id="internship" class="section">
+<h2>🏢 Internship Experience</h2>
+<div class="card">
+<b>AI Intern, Infosys Springboard</b><br>
+February 2025 – March 2025<br>
+Advanced AI-Driven Legal Document Summarization and Risk Assessment
+</div>
+<div class="card">
+<b>AI Intern, Tech Saksham – AICTE | Microsoft | SAP</b><br>
+January 2025 – March 2025<br>
+AI: Transformative Learning under Tech Saksham
+</div>
+<div class="card">
+<b>Python Development Intern, The Black Pearls – AICTE Approved</b><br>
+June 2024 – July 2024<br>
+Hands-on Python Development with real-time coding tasks
+</div>
+</div>
+
+<div id="skills" class="section">
+<h2>🧠 Skills</h2>
+<div class="card">
+<b>Languages:</b> Python, Java (Basics)<br><br>
+<b>Tools:</b> VS Code, GitHub<br><br>
+<b>Technical Skills:</b> AI Fundamentals, Machine Learning Algorithms, Natural Language Processing<br><br>
+<b>Soft Skills:</b> Team player, Quality-focused & detail-oriented, Strong communication skills, Analytical & problem-solving
+</div>
+</div>
+
+<div id="projects" class="section">
+<h2>🚀 Projects</h2>
+<div class="card">
+<b>Advanced Signature Verification System with Forgery Type Classification</b>
+<p>Built a machine learning-based application that uses classification algorithms to detect whether a signature is genuine or forged and categorize it into simple, skilled, or unskilled forgery types.</p>
+</div>
+<div class="card">
+<b>Loan Approval Prediction Using Machine Learning</b>
+<p>Developed a loan approval prediction model using machine learning algorithms (Logistic Regression, Decision Tree, Random Forest, and K-Nearest Neighbors) to analyze applicant details and improve prediction accuracy through model training and evaluation.</p>
+</div>
+</div>
+
+<div id="certifications" class="section">
+<h2>📜 Certifications</h2>
+<div class="card">
+<p><b>Cisco</b>: C Programming, Python Programming, Networking Essentials</p>
+<p><b>Coursera</b>: Python Programming, Artificial Intelligence, Machine Learning</p>
+<p><b>Oracle</b>: Generative Artificial Intelligence</p>
+<p><b>AICTE</b>: Artificial Intelligence and Machine Learning Internship Program</p>
+<p><b>Cambridge</b>: Advanced English Proficiency – CEFR Level C1</p>
+<p><b>Pearson</b>: Professional Communication Skills</p>
+</div>
+</div>
+
+<div id="contact" class="section">
+<h2>📞 Contact</h2>
+<div class="card">
+📧 <a href="mailto:manvithagorla@gmail.com">manvithagorla@gmail.com</a><br>
+📱 +91-7386557447<br><br>
+🔗 LinkedIn: <a href="https://www.linkedin.com/in/gorla-manvitha-b1b720294" target="_blank">linkedin.com/in/gorla-manvitha-b1b720294</a><br>
+🌐 GitHub: <a href="https://github.com/Manvithagorla" target="_blank">github.com/Manvithagorla</a>
+</div>
+</div>
+
+</div> <!-- main-content -->
+
+<script>
+function showSection(id){
+    const sections = document.querySelectorAll('.section');
+    sections.forEach(sec => sec.classList.remove('active'));
+    const target = document.getElementById(id);
+    if(target) target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
